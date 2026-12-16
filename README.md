@@ -31,23 +31,6 @@ this is a customised abacus designed in Fusion 360. It has 13 columns with one u
 | Upper Beads | single bead in each column | 13 |
 | Lower Beads | four beads in each column | 52 |
 
-## Specifications
-
-| Parameter | Value |
-|-----------|-------|
-| Abacus Type | Japanese Soroban |
-| Number of Columns | 13 |
-| Upper Beads | 13 |
-| Lower Beads | 52 |
-| Total Beads | 65 |
-| Number of Rods | 13 |
-| Bead Diameter | 12 mm |
-| Rod Diameter | 3 mm |
-| Column Spacing | 18 mm |
-| Overall Width | 260 mm |
-| Overall Height | 180 mm |
-| Overall Depth | 22 mm |
-
 ## Bill of Materials
 
 Source: `BOM.csv`
