@@ -1,6 +1,6 @@
 # Custom   Abacus
  
-this is a customised abacus designed in Fusion 360. It has 13 columns with one upper bead and four lower beads in each column, making a total of 65 beads. The abacus has a custom designed frame with curved edges and specially shaped side supports. The beads can slide along the vertical rods and are separated by a horizontal divider. The body has a walnut wood finish with brass and dark details, and it also has a small nameplate at the bottom to give it a more customised look.
+this is a customised abacus designed in Fusion 360. It has 13 columns with one upper bead and four lower beads in each column, making a total of 65 beads. The abacus has a custom designed frame with curved edges and specially shaped side supports. The beads can slide along the vertical rods and are separated by a horizontal divider. The body has a walnut wood finish with brass and dark details, and it also has a small nameplate at the bottom to give it a more customised look.https://www.printables.com/model/1961361-abacus
 
 ## Features
 
